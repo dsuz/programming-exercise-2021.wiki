@@ -26,6 +26,7 @@
 
 # 参考資料
 
-- 独習C# 新版
-- 確かな力が身につくC#「超」入門 第2版
+- 書籍
+  - 独習C# 新版
+  - 確かな力が身につくC#「超」入門 第2版
 - [昨年度の内容](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/wiki)
