@@ -24,7 +24,7 @@
 - [paiza ラーニング C# 入門編](https://paiza.jp/works/cs/primer)
 - [paiza ラーニング プログラミングスキルチェック]()
 - [C#（言語）の授業内容](https://github.com/dsuz/csharp-2021/wiki)
-- [Unity（ゲーム制作Ⅰ）の授業内容](https://github.com/dsuz/csharp-2021/wiki)
+- [Unity（ゲーム制作Ⅰ）の授業内容](https://github.com/dsuz/unity-game-dev1-1st-term-2021/wiki)
 
 ## 参考資料
 
