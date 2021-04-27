@@ -13,7 +13,7 @@ Unity やプログラミングには、ルールがたくさんあります。�
    - 2D/3D ではとりえあず 2D を選んでください
    - 3D を選んだ場合も、特に問題はありません
    - 2D/3D は後で切り替えることができます
-2. [1st_week_exercise.unitypackage](https://github.com/dsuz/programming-exercise-2021/raw/master/UnityPackages/1st_week_exercise.unitypackage) をダウンロードし、作ったプロジェクトにインポートする
+2. [1st_week_exercise.unitypackage](https://github.com/dsuz/programming-exercise-2021/raw/master/Unity%20Packages/1st_week_exercise.unitypackage) をダウンロードし、作ったプロジェクトにインポートする
 3. Project ウィンドウから Assets/1-InputAndOutput/InputAndOutput を探し、ダブルクリックして開く
 
 これ以降は授業内で解説・説明します。
