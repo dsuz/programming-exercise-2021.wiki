@@ -60,4 +60,4 @@
 
 - Unity の教科書 - Chapter2: 2-4
 - 独習 C# - 第2章: 2.1, 2.2
-- [ドットインストール C# 入門](https://dotinstall.com/lessons/basic_csharp) - #04 ~ #07
+- paiza C#入門編 - [C#入門編1: プログラミングを学ぶ](https://paiza.jp/works/cs/primer/beginner-cs1)
