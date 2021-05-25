@@ -2,7 +2,7 @@
 
 1. プログラムを修正する（既存のプログラムを修正して機能を加える）
 2. コンポーネントを取得して操作する
-3. プレハブを生成する
+3. プレハブを元にして GameObject を生成する
 
 # 教材をセットアップする
 1. 前回のプロジェクトがあるなら [3rd_week_exercise.unitypackage](https://github.com/dsuz/programming-exercise-2021/raw/master/Unity%20Packages/3rd_week_exercise.unitypackage) をダウンロードし、インポートする
