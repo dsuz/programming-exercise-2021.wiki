@@ -4,20 +4,20 @@
 
 - [[1st-week]] - Unity 上で C# を実行する
 - [[2nd-week]] - 変数、型
-- [[3rd-week]] - コンポーネントを取得して機能を呼び出したり設定を変える
-- 4th-week - 制御構文 (条件分岐)、入力の検出、変数のスコープとアクセス修飾子
-- 5th-week - 制御構文（繰り返し処理）、配列
-- 6th-week - 演習
+- [[3rd-week]] - 弾を発射する 2D プラットフォーマーゲーム
+- [[4th-week]] - 砲台を操作して岩を破壊するゲーム
+- 5th-week
+- 6th-week
 
 ## 第２ターム
 
-- 1st-week - オブジェクトを操作する
-- 2nd-week - オブジェクトを動かす、2D Raycast、レイヤー (Layer)
-- 3rd-week - トラブルシューティングとデバッグ
-- 4th-week - コレクション
-- 5th-week - 継承、多態性
-- 6th-week - ジェネリック メソッドと GetComponent
-- 7th-week - 非同期処理
+- 1st-week
+- 2nd-week
+- 3rd-week
+- 4th-week
+- 5th-week
+- 6th-week
+- 7th-week
 
 ## 関連ページ
 
