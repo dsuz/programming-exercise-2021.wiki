@@ -11,13 +11,13 @@
 
 ## 第２ターム
 
-- [[1st-week]] 巡回 (patrol) と raycast
-- [[2nd-week]]
-- [[3rd-week]]
-- [[4th-week]]
-- [[5th-week]]
-- [[6th-week]]
-- [[7th-week]]
+- [[2nd-term-1st-week]] 巡回 (patrol) と raycast
+- [[2nd-term-2nd-week]]
+- [[2nd-term-3rd-week]]
+- [[2nd-term-4th-week]]
+- [[2nd-term-5th-week]]
+- [[2nd-term-6th-week]]
+- [[2nd-term-7th-week]]
 
 ## 関連ページ
 
