@@ -36,7 +36,7 @@ RedCircle が Targets に設定された GameObject を巡回するが、設定�
 
 ## 課題3（5点）
 
-RedCircle が Targets に設定された GameObject を巡回するが、壁にぶつかった場合は移動の目的地を次に設定された目的地に変えるようにプログラムを修正せよ。
+RedCircle が Targets に設定された GameObject を巡回するが、何かにぶつかった場合は移動の目的地を次に設定された目的地に変えるようにプログラムを修正せよ。
 
 ## 課題4（10点）
 
