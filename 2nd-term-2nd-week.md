@@ -3,7 +3,7 @@
 - 「待つ」…非同期・遅延実行
 
 # 教材をセットアップする
-1. 前回のプロジェクトがあるなら [2nd_term_1st_week_exercise.unitypackage](https://github.com/dsuz/programming-exercise-2021/raw/master/Unity%20Packages/2nd_term_1st_week_exercise.unitypackage) をダウンロードし、インポートする
+1. 前回のプロジェクトがあるなら [2nd_term_2nd_week_exercise.unitypackage](https://github.com/dsuz/programming-exercise-2021/raw/master/Unity%20Packages/2nd_term_2nd_week_exercise.unitypackage) をダウンロードし、インポートする
    - なければ新しいプロジェクトを作ってダウンロード・インポートする
 2. Project ウィンドウからシーン Assets/2-2 Asynchronous/StopWatch/StopWatchByTimer を探し、ダブルクリックして開く
 3. シーンを実行し、ボタンをクリックしてストップウォッチが動くことを確認しておくこと
@@ -93,7 +93,7 @@ StopWatchByCoroutine シーンでは、コルーチンを使ってストップ�
 
 まずは以下をやってみましょう。
 
-1. /Assets/2-2 Asynchronous/Fade/Fade シーンを開いて実行する
+1. Assets/2-2 Asynchronous/Fade/Fade シーンを開いて実行する
 2. FadeByTimer ボタンをクリックすると、タイマーを使って画面のフェードアウトを<u>してから</u>音を鳴らしてログを出力している
    - このやり方で、「シーンをフェードアウトして別のシーンを読み込む」ことができる
 3. シーンの実行を止め、PanelForFade オブジェクトに追加されている Animator コンポーネントを有効にする
