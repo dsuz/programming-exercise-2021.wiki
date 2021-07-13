@@ -56,8 +56,8 @@ StopWatchByCoroutine シーンでは、コルーチンを使ってストップ�
       2. new WaitForSecondsRealtime(float) - float で指定した秒数（実時間）待つ
       3. new WaitForEndOfFrame() - 次の描画が終わるまで待つ
       4. null - 次の描画が始まる（前）まで待つ（最低限だけ待つ）
-      5. break - コルーチンを止めて破棄する
-      6. new WaitForFixedUpdate() - 物理演算が終わるまで待つ
+      5. new WaitForFixedUpdate() - 物理演算が終わるまで待つ
+   3. 関数内で `yield break;`  を実行すると「コルーチンを止めて破棄する」ことができる
 2. コルーチンを開始する
    - StartCoroutine() 関数の引数に、定義した関数を指定して呼び出すことでコルーチンを開始する
    - StartCoroutine() 関数の戻り値は Coroutine 型である。戻り値は受け取らなくてもよい。
