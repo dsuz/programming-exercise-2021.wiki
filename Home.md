@@ -12,7 +12,7 @@
 ## 第２ターム
 
 - [[2nd-term-1st-week]] 巡回 (patrol) と raycast
-- [[2nd-term-2nd-week]]
+- [[2nd-term-2nd-week]] シーン遷移する、シーンをまたいでデータを渡す、データを保存する
 - [[2nd-term-3rd-week]]
 - [[2nd-term-4th-week]]
 - [[2nd-term-5th-week]]
