@@ -8,9 +8,26 @@
 
 # 解説
 
-UnityEvent（完全修飾名は UnityEngine.Events.UnityEvent）は Unity が提供している「クラス」である。これを上手に使うと、プログラミングの量を減らし、開発効率を上げることができる。
+UnityEvent（完全修飾名は UnityEngine.Events.UnityEvent）は Unity が提供している「クラス」である。これを上手に使うと、コードの量を減らし、開発効率を上げることができる。
+
+Unity の UI > Button では、クリックした時に呼び出す GameObject と関数、引数を指定して呼び出すことができる。これは UnityEvent を使って作られている。C# スクリプト コンポーネントに UnityEvent 型のメンバ変数を宣言し、Inspector から設定できるようにする（つまり public にするか [SerializeField] 属性をつける）だけで、Button と同じように Inspector から関数を割り当てられるようになる。
+
+関数を複数割り当てることもできる。しかし割り当てられる変数には以下の制限がある。
+
+- コンポーネントの public 関数であること
+  - private 関数は割り当てられない
+- 引数なし、もしくは引数が１つであること
+- 引数の型が単純な型であること
+  - float, bool, string, int などの組み込み型は割り当てられる
+  - Vector2/3 は割り当てられない
+  - Sprite は割り当てられる
+  - Color は割り当てられない
+
+関数と同様にプロパティも割り当てられる。
 
 # 課題
+
+"2 UnityEvent" シーンに対して以下のように機能を修正・追加せよ。
 
 ## 課題 1（5点）
 
