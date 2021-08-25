@@ -43,4 +43,4 @@ Unity の UI > Button では、クリックした時に呼び出す GameObject �
 
 ## 課題 4（5点）
 
-Elevator が上に上がっている時にもう一度 Elevator に乗ったら、Elevator が元の位置に戻るようにせよ。
+Elevator が上に上がりきった後にもう一度 Elevator に乗ったら、Elevator が元の位置に戻るようにせよ。
