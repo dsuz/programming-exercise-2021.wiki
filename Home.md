@@ -15,7 +15,7 @@
 - [[2nd-term-2nd-week]] - 待つ/遅延実行/非同期 - タイマー、コルーチン、アニメーション イベント
 - [[2nd-term-3rd-week]] - シーンを遷移する、シーンをまたいでデータを渡す、データを保存する
 - [[2nd-term-4th-week]] - UnityEvent を使ってコードの量を減らす
-- [[2nd-term-5th-week]]
+- [[2nd-term-5th-week]] - Root Motion/Animator Transition
 - [[2nd-term-6th-week]]
 - [[2nd-term-7th-week]]
 
