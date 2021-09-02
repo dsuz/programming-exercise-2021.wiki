@@ -159,4 +159,4 @@ Animator Controller の設定は以下のようになっています。
 - PlatformPlayerController2D コンポーネントは使ってもよい（自分でスクリプトを書いてもよい）
 - 最低限 "Idle" "Jump" "Run" のアニメーションをすること
 
-スプライト アニメーションのプレビューはデフォルトでは見ることができませんが、[Sprite Animation Preview](https://assetstore.unity.com/packages/tools/utilities/sprite-animation-preview-37611) アセットを使うとプレビューを見られます。アセットを入れたくない人は、[2DのSprite Animationをプレビューする裏技](https://tsubakit1.hateblo.jp/entry/2017/11/14/233944)に書いてある方法でプレビューを見られます。
+スプライト アニメーションのプレビューはデフォルトでは見ることができませんが、[Sprite Animation Preview](https://assetstore.unity.com/packages/tools/utilities/sprite-animation-preview-37611) アセットを使うとプレビューを見られます。アセットを入れたくない時は、[2DのSprite Animationをプレビューする裏技](https://tsubakit1.hateblo.jp/entry/2017/11/14/233944)に書いてある方法でプレビューを見られます。
