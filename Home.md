@@ -4,7 +4,7 @@
 
 - [[1st-term-1st-week]] - Unity 上で C# を実行する
 - [[1st-term-2nd-week]] - 変数、型
-- [[1st-term-3rd-week]] - 弾を発射する 2D プラットフォーマーゲーム
+- [[1st-term-3rd-week]] - 弾を発射する 2D プラットフォーマーゲーム - コンポーネントの取得と操作、プレハブからの GameObject の生成
 - [[1st-term-4th-week]] - 砲台を操作して岩を破壊するゲーム
 - [[1st-term-5th-week]] - フラッピーバードのように鳥が羽ばたくゲーム
 - ~6th-week~
