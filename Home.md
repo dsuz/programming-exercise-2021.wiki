@@ -19,7 +19,7 @@
 - [2nd-term-6th-week](http://bboydaisuke.wp.xdomain.jp/2021/09/08/2d-game-kit/) - 2D Game Kit を使ってみる
 
 ## 第３ターム B
-- [3rd-term-1st-week-b] 手続き型プログラミングの基本
+- [[3rd-term-1st-week-b]] 手続き型プログラミングの基本
 
 ## 関連ページ
 
