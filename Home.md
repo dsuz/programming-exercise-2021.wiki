@@ -18,6 +18,10 @@
 - [[2nd-term-5th-week]] - Root Motion/Animator Transition
 - [2nd-term-6th-week](http://bboydaisuke.wp.xdomain.jp/2021/09/08/2d-game-kit/) - 2D Game Kit を使ってみる
 
+## 第３ターム A
+- [[3rd-term-1st-week]] 入力を受け取る (Unity)
+- [[3rd-term-2nd-week]] 一般プログラミング問題 (paiza)
+
 ## 第３ターム B
 - [[3rd-term-1st-week-b]] 手続き型プログラミングの基本
 - [[3rd-term-2nd-week-b]] 手続き型プログラミングの基本
