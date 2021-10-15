@@ -28,7 +28,7 @@
 
 ### 課題 1-1 入力を受け付けて Rigidbody を動かす
 
-/Assets/_3-1B Input/1 WASD/2D Shooter シーンを開き、実行して「A, D / 左右 のカーソルキー」で SpaceShip が左右に動くことを確認せよ。
+/Assets/3-1 Input/1 WASD/2D Shooter シーンを開き、実行して「A, D / 左右 のカーソルキー」で SpaceShip が左右に動くことを確認せよ。
 
 確認したら、以下を作れ。
 
@@ -64,7 +64,7 @@
 
 ### 課題 2-1 マウスの位置にオブジェクトを動かす
 
-/Assets/_3-1B Input/2 Mouse/Canon Shooter シーンを開き、実行して「砲台がマウスカーソルの方向を向く」ことを確認せよ。
+/Assets/3-1 Input/2 Mouse/Canon Shooter シーンを開き、実行して「砲台がマウスカーソルの方向を向く」ことを確認せよ。
 
 確認したら、以下を作れ。
 
