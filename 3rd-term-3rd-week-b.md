@@ -11,3 +11,5 @@
 
 # 課題
 - [Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「標準入出力」の STEP 1~6, FINAL 問題（７問）
+- [スキルチェック見本問題セット](https://paiza.jp/works/mondai/skillcheck_sample/problem_index?language_uid=c-sharp) の「
+長テーブルのうなぎ屋」（１問）
