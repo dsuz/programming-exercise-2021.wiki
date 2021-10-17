@@ -21,7 +21,7 @@
 ## 第３ターム A
 - [[3rd-term-1st-week]] - 入力を受け取る (Unity)
 - [[3rd-term-2nd-week]] - 一般プログラミング問題 (paiza)
-- [[3rd-term-3rd-week]] - 
+- [[3rd-term-3rd-week]] - 手続き型プログラミング (track)
 - [[3rd-term-4th-week]] - 
 - [[3rd-term-5th-week]] - 
 - [[3rd-term-6th-week]] - 
