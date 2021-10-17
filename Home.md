@@ -29,8 +29,8 @@
 ## 第３ターム B
 - [[3rd-term-1st-week-b]] - 手続き型プログラミングの基本
 - [[3rd-term-2nd-week-b]] - 手続き型プログラミングの基本
-- [[3rd-term-3rd-week-b]] - 
-- [[3rd-term-4th-week-b]] - 
+- [[3rd-term-3rd-week-b]] - Unity 3D のキャラクター操作
+- [[3rd-term-4th-week-b]] - 一般プログラミング問題 (paiza)
 - [[3rd-term-5th-week-b]] - 
 - [[3rd-term-6th-week-b]] - 
 
