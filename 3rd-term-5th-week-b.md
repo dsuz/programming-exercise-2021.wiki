@@ -10,6 +10,9 @@
 0. 質疑をしたら一問10点
 
 # 課題
+- [Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「文字列」の STEP 1~6, FINAL 問題（７問）
 - [Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「forループ」の STEP 1~4, FINAL 問題（４問）
 - [スキルチェック過去問題セット](https://paiza.jp/works/mondai/skillcheck_archive/problem_index?language_uid=c-sharp) の「
 日別訪問者数の最大平均区間」（１問）
+- [スキルチェック過去問題セット](https://paiza.jp/works/mondai/skillcheck_archive/problem_index?language_uid=c-sharp) の「
+みんなでしりとり」（１問）
