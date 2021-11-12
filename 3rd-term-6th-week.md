@@ -7,5 +7,5 @@
 # 課題
 [プログラム演習 3-6](https://vantan.train.tracks.run/class/2713/info)
 
-# 問題
+# テスト
 [プログラム演習 PS21A 第3ターム末 テスト](https://vantan.train.tracks.run/class/2674/info)
