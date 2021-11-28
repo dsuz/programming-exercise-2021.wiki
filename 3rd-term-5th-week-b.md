@@ -14,3 +14,10 @@
 - [Cランクレベルアップメニュー](https://paiza.jp/works/mondai/c_rank_level_up_problems/problem_index?language_uid=c-sharp) の「文字列」の STEP 1～6, FINAL 問題（７問）
 - [スキルチェック過去問題セット](https://paiza.jp/works/mondai/skillcheck_archive/problem_index?language_uid=c-sharp) の「
 みんなでしりとり」（１問）
+
+# 授業の流れ
+1. テスト
+# 評価基準
+1. 正答数 x 10点
+# 問題
+[プログラム演習 PS21B 第3ターム末 テスト](https://vantan.train.tracks.run/class/2675/info)
