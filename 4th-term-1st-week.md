@@ -1,8 +1,8 @@
 # 授業の流れ
 1. [今回の課題](https://vantan.train.tracks.run/classes/2793) に解答する（30 分）
 1. 終了後、問題ができた者は前に出て発表する
-1. すべての問題の質疑が終わったら [次回の課題](https://vantan.train.tracks.run/classes/2794) に取り掛かる
-1. 残りの時間は「今回の課題」もしくは「次回の課題」を解く時間とする
+1. すべての問題の質疑が終わったら [次回発表する課題](https://vantan.train.tracks.run/classes/2794) に取り掛かる
+1. 残りの時間は「今回の課題」もしくは「次回発表する課題」を解く時間とする
 1. 「今回の課題」の提出締切はチャイムが鳴るまでとする
 
 # 評価基準
@@ -11,6 +11,6 @@
 
 # 課題
 1. [プログラム演習 4-1 PS21A](https://vantan.train.tracks.run/classes/2793) - 今回の課題
-1. [プログラム演習 4-2 PS21A](https://vantan.train.tracks.run/classes/2794) - 次回の課題
+1. [プログラム演習 4-2 PS21A](https://vantan.train.tracks.run/classes/2794) - 次回発表する課題
 
 ※ログインできない、テストが見られないなどの問題があったら連絡をください。ギリギリにやらないようお勧めします。
