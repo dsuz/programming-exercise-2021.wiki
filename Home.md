@@ -35,7 +35,7 @@
 - [[3rd-term-6th-week-b]] - テスト (track)
 
 ## 第４ターム A
-- [[4th-term-1st-week]] - 
+- [[4th-term-1st-week]] - 手続き型プログラミング (track)
 - [[4th-term-2nd-week]] - 
 - [[4th-term-3rd-week]] - 
 - [[4th-term-4th-week]] - 
@@ -44,7 +44,7 @@
 
 ## 第４ターム B
 - [[4th-term-1st-week-b]] - 一般プログラミング問題 (paiza)
-- [[4th-term-2nd-week-b]] - 
+- [[4th-term-2nd-week-b]] - 一般プログラミング問題 (paiza)
 - [[4th-term-3rd-week-b]] - 
 - [[4th-term-4th-week-b]] - 
 - [[4th-term-5th-week-b]] - 
