@@ -11,8 +11,10 @@
 # 課題
 1. [スキルチェック問題集の D ランクの問題](https://paiza.jp/challenges/ranks/d) をどれでもよいので <u>**2 分以内**</u>に<u>**３問**</u>解く（10点 x3）
    - 「2分以内に解けた問題」が「3問」あること
-2. [スキルチェック問題集の C ランクの問題](https://paiza.jp/challenges/ranks/c) をどれでもよいので <u>**15分以内**</u>に解く（10点）
+2. [スキルチェック問題集の C ランクの問題](https://paiza.jp/challenges/ranks/c) をどれでもよい(
+※) ので <u>**15分以内**</u>に解く（10点）
    - 「15分以内に解けた問題」が1問あればよい
+   - （※）これまでに課題で出したものは除く
 3. [問題集の戦セット](https://paiza.jp/works/mondai/warset/problem_index?language_uid=c-sharp) の問題すべて（9 問）
 4. [問題集の論理演算メニュー](https://paiza.jp/works/mondai/logical_operation/problem_index?language_uid=c-sharp) の問題すべて（10問）
 
