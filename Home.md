@@ -36,8 +36,8 @@
 
 ## 第４ターム A
 - [[4th-term-1st-week]] - 手続き型プログラミング (track)
-- [[4th-term-2nd-week]] - 
-- [[4th-term-3rd-week]] - 
+- 4th-term-2nd-week - 課題発表のみ
+- [[4th-term-3rd-week]] - 手続き型プログラミング (AOJ)
 - [[4th-term-4th-week]] - 
 - [[4th-term-5th-week]] - 
 - [[4th-term-6th-week]] - 
