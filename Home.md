@@ -45,8 +45,8 @@
 ## 第４ターム B
 - [[4th-term-1st-week-b]] - 一般プログラミング問題 (paiza)
 - [[4th-term-2nd-week-b]] - 一般プログラミング問題 (paiza) 年末スペシャル
-- [[4th-term-3rd-week-b]] - 
-- [[4th-term-4th-week-b]] - 
+- 4th-term-3rd-week-b - 課題発表のみ
+- [[4th-term-4th-week-b]] - 速解きプログラミング問題 (paiza)
 - [[4th-term-5th-week-b]] - 
 - [[4th-term-6th-week-b]] - 
 
