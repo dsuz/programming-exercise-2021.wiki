@@ -9,7 +9,7 @@
 * 質疑をしたら一問10点
 
 # 次回発表する課題
-- [累積和メニュー](https://paiza.jp/works/mondai/prefix_sum_problems/problem_index?language_uid=c-sharp) の以下の問題（計16問）
+- [累積和メニュー](https://paiza.jp/works/mondai/prefix_sum_problems/problem_index?language_uid=c-sharp) の以下の問題（計８問）
   1. 「【区間の和】 区間の和 4」の STEP: 1~3 と FINAL 問題（４問）
   1. 「【連続する N 個の和の最大値】 連続する N 個の和の最大値 4」の STEP: 1~3 と FINAL 問題（４問）
 
