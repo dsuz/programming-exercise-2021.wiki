@@ -39,8 +39,8 @@
 - 4th-term-2nd-week - 課題発表のみ
 - [[4th-term-3rd-week]] - 手続き型プログラミング (AOJ)
 - [[4th-term-4th-week]] - 一般プログラミング問題 (paiza)
-- [[4th-term-5th-week]] - 
-- [[4th-term-6th-week]] - 
+- [[4th-term-5th-week]] - 累積和（paiza）
+- 4th-term-6th-week - 課題発表のみ
 
 ## 第４ターム B
 - [[4th-term-1st-week-b]] - 一般プログラミング問題 (paiza)
