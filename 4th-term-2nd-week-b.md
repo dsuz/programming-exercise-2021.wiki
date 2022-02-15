@@ -14,7 +14,7 @@
 2. [スキルチェック問題集の C ランクの問題](https://paiza.jp/challenges/ranks/c) をどれでもよい（※） ので <u>**15分以内**</u>に解く（10点）
    - 「15分以内に解けた問題」が1問あればよい
    - （※）これまでに課題で出したものは除く
-3. [問題集の戦セット](https://paiza.jp/works/mondai/warset/problem_index?language_uid=c-sharp) の問題すべて（9 問）
-4. [問題集の論理演算メニュー](https://paiza.jp/works/mondai/logical_operation/problem_index?language_uid=c-sharp) の問題すべて（10問）
+3. [問題集の戦セット](https://paiza.jp/works/mondai/warset/problem_index?language_uid=c-sharp) の問題すべて（9 問 x 3点）
+4. [問題集の論理演算メニュー](https://paiza.jp/works/mondai/logical_operation/problem_index?language_uid=c-sharp) の問題すべて（10問 x 3点）
 
 期限は 1/17（月）の授業開始時までです。授業開始時にチェックします。この日の授業に出席できない人は、<u>その時間の前に</u>連絡し、代わりの提出方法を提案してください。
